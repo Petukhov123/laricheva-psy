@@ -293,3 +293,15 @@ footer a{color:#C9BBA4}
 .rev-shots img{aspect-ratio:3/4;object-fit:cover;object-position:top;background:#fff}
 @media (max-width:900px){.quote-grid{columns:1}.rev-shots{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:520px){.rev-shots{grid-template-columns:repeat(2,1fr)}}
+
+/* v3: collapsible lists, social-price block, toned about photo */
+.collapsible .extra{display:none}
+.collapsible.all .extra{display:block}
+.quote-grid.collapsible.all .extra{display:block}
+.more-row{margin:28px 0 0;text-align:center}
+.social{margin-top:36px;padding:32px 36px;border:1px solid var(--gold-soft);border-radius:var(--r);background:var(--paper);max-width:860px}
+.social h3{margin:0 0 14px}
+.social p{margin:0 0 12px}
+.social p:last-child{margin:0}
+.social a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.about-photo{filter:sepia(.55) saturate(.7) hue-rotate(-6deg) contrast(1.03)}
